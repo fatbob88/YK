@@ -1,0 +1,9 @@
+﻿  ClientSocket.cpp
+  CWatchDialog.cpp
+C:\Users\fatbob\Desktop\易道云\远控IOCP版\远控IOCP梦幻版\RemoteClient\CWatchDialog.cpp(62,15): warning C4244: “初始化”: 从“int”转换到“float”，可能丢失数据
+C:\Users\fatbob\Desktop\易道云\远控IOCP版\远控IOCP梦幻版\RemoteClient\CWatchDialog.cpp(63,16): warning C4244: “初始化”: 从“int”转换到“float”，可能丢失数据
+C:\Users\fatbob\Desktop\易道云\远控IOCP版\远控IOCP梦幻版\RemoteClient\CWatchDialog.cpp(65,8): warning C4244: “初始化”: 从“float”转换到“int”，可能丢失数据
+C:\Users\fatbob\Desktop\易道云\远控IOCP版\远控IOCP梦幻版\RemoteClient\CWatchDialog.cpp(66,8): warning C4244: “初始化”: 从“float”转换到“int”，可能丢失数据
+  StatusDlg.cpp
+  正在生成代码...
+  RemoteClient.vcxproj -> C:\Users\fatbob\Desktop\易道云\远控IOCP版\远控IOCP梦幻版\Debug\RemoteClient.exe

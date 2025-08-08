@@ -1,0 +1,26 @@
+﻿  pch.cpp
+  Command.cpp
+C:\Users\fatbob\Desktop\易道云\远控IOCP版\远控IOCP梦幻版\RemoteCtrl\Packet.h(14,1): warning C4267: “=”: 从“size_t”转换到“DWORD”，可能丢失数据
+C:\Users\fatbob\Desktop\易道云\远控IOCP版\远控IOCP梦幻版\RemoteCtrl\Command.h(127,32): warning C4244: “=”: 从“intptr_t”转换到“int”，可能丢失数据
+C:\Users\fatbob\Desktop\易道云\远控IOCP版\远控IOCP梦幻版\RemoteCtrl\Command.h(333,1): warning C4267: “参数”: 从“size_t”转换到“int”，可能丢失数据
+  EdoyunServer.cpp
+C:\Users\fatbob\Desktop\易道云\远控IOCP版\远控IOCP梦幻版\RemoteCtrl\EdoyunThread.h(190,1): warning C4267: “=”: 从“size_t”转换到“int”，可能丢失数据
+C:\Users\fatbob\Desktop\易道云\远控IOCP版\远控IOCP梦幻版\RemoteCtrl\Packet.h(14,1): warning C4267: “=”: 从“size_t”转换到“DWORD”，可能丢失数据
+C:\Users\fatbob\Desktop\易道云\远控IOCP版\远控IOCP梦幻版\RemoteCtrl\Command.h(127,32): warning C4244: “=”: 从“intptr_t”转换到“int”，可能丢失数据
+C:\Users\fatbob\Desktop\易道云\远控IOCP版\远控IOCP梦幻版\RemoteCtrl\Command.h(333,1): warning C4267: “参数”: 从“size_t”转换到“int”，可能丢失数据
+C:\Users\fatbob\Desktop\易道云\远控IOCP版\远控IOCP梦幻版\RemoteCtrl\EdoyunServer.cpp(98,81): warning C4267: “参数”: 从“size_t”转换到“int”，可能丢失数据
+  EdoyunTool.cpp
+  LockDialog.cpp
+  RemoteCtrl.cpp
+C:\Users\fatbob\Desktop\易道云\远控IOCP版\远控IOCP梦幻版\RemoteCtrl\Packet.h(14,1): warning C4267: “=”: 从“size_t”转换到“DWORD”，可能丢失数据
+C:\Users\fatbob\Desktop\易道云\远控IOCP版\远控IOCP梦幻版\RemoteCtrl\ServerSocket.h(92,1): warning C4267: “参数”: 从“size_t”转换到“int”，可能丢失数据
+C:\Users\fatbob\Desktop\易道云\远控IOCP版\远控IOCP梦幻版\RemoteCtrl\Command.h(127,32): warning C4244: “=”: 从“intptr_t”转换到“int”，可能丢失数据
+C:\Users\fatbob\Desktop\易道云\远控IOCP版\远控IOCP梦幻版\RemoteCtrl\Command.h(333,1): warning C4267: “参数”: 从“size_t”转换到“int”，可能丢失数据
+C:\Users\fatbob\Desktop\易道云\远控IOCP版\远控IOCP梦幻版\RemoteCtrl\EdoyunThread.h(190,1): warning C4267: “=”: 从“size_t”转换到“int”，可能丢失数据
+C:\Users\fatbob\Desktop\易道云\远控IOCP版\远控IOCP梦幻版\RemoteCtrl\RemoteCtrl.cpp(207,94): warning C4267: “参数”: 从“size_t”转换到“int”，可能丢失数据
+C:\Users\fatbob\Desktop\易道云\远控IOCP版\远控IOCP梦幻版\RemoteCtrl\RemoteCtrl.cpp(210,93): warning C4267: “参数”: 从“size_t”转换到“int”，可能丢失数据
+  ServerSocket.cpp
+C:\Users\fatbob\Desktop\易道云\远控IOCP版\远控IOCP梦幻版\RemoteCtrl\Packet.h(14,1): warning C4267: “=”: 从“size_t”转换到“DWORD”，可能丢失数据
+C:\Users\fatbob\Desktop\易道云\远控IOCP版\远控IOCP梦幻版\RemoteCtrl\ServerSocket.h(92,1): warning C4267: “参数”: 从“size_t”转换到“int”，可能丢失数据
+  正在生成代码...
+  RemoteCtrl.vcxproj -> C:\Users\fatbob\Desktop\易道云\远控IOCP版\远控IOCP梦幻版\x64\Debug\RemoteCtrl.exe
